@@ -21,7 +21,6 @@ Full-stack & systems tinkerer building **OpenWrt networking suites**, **AI Agent
 
 | Repository | Stack | Highlights |
 | :--- | :--- | :--- |
-| **[panel-mail-mcp](https://github.com/alexzhong233/panel-mail-mcp)** | `Python` `MCP` | Remote MCP server for VPS panels (`2S-UI` / `S-UI` / `3x-ui`) & multi-provider email with OAuth 2.0 + PKCE |
 | **[agy-powertools](https://github.com/alexzhong233/agy-powertools)** | `JS` `Electron` | Antigravity native UI enhancement plugin with local CodeBuddy CLI subagent backend, usage stats & localization |
 | **[agy-powertools-mods-buddy-bridge](https://github.com/alexzhong233/agy-powertools-mods-buddy-bridge)** | `JS` | Companion Subagent Adapter Protocol v1 for local CodeBuddy CLI + monthly credit tracker aux-pane |
 | **[codex-micro-bridge](https://github.com/alexzhong233/codex-micro-bridge)** | `JS` `HID` | Hardware bridge connecting MelGeek MADE90 & Work Louder Codex Micro to Antigravity & Orca with live 6-slot LEDs |
@@ -53,4 +52,4 @@ Full-stack & systems tinkerer building **OpenWrt networking suites**, **AI Agent
 
 ---
 
-> 💡 **Tip:** Browse by GitHub Topics (`openwrt`, `mcp`, `antigravity`, `rust`, `tauri`, `openidea`) in the **Repositories** tab to filter projects by domain.
+> 💡 **Tip:** Browse by GitHub Topics (`openwrt`, `antigravity`, `rust`, `tauri`, `openidea`) in the **Repositories** tab to filter projects by domain.
